@@ -22,3 +22,34 @@
 
 # Local VS Code ESP-IDF configuration
 .vscode/settings.json
+
+# Local artwork, exports and workstation state
+*.[aA][iI]
+*.[pP][sS][dD]
+*.asset-diagnostic*.json
+*.xls
+*.xlsx
+*.xlsm
+*.webarchive
+*.bak
+*.kicad_prl
+~*.lck
+fp-info-cache
+*-backups/*.zip
+*.kicad_pcb.zip
+*.gbr
+*.gbrjob
+*.xln
+*.drl
+*.odbjob
+**/CAMOutputs/**
+**/fabrication/**/*.zip
+**/Gerber Files/**/*.zip
+*.elf
+xcuserdata/
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+.DS_Store
+.history/
+
+**/*-backups/*.zip
