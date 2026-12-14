@@ -5,6 +5,9 @@ on:
     branches: [main, 'feature/**']
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   host-decoder:
     runs-on: ubuntu-latest
